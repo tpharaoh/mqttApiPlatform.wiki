@@ -9,7 +9,7 @@ this will have Symfony watch for commands (ROADMAP, need to copy this from my pr
 ### bin/console mqttLoop
 this will start the never ending subscriber to the MQTT
 
-###install jwt tokens
+### install jwt tokens
 ```mkdir config/jwt
 jwt_passphrase=${JWT_PASSPHRASE:-$(grep ''^JWT_PASSPHRASE='' .env | cut -f 2 -d ''='')}
 echo "$jwt_passphrase" | openssl genpkey -out config/jwt/private.pem -pass stdin -aes256 -algorithm rsa -pkeyopt rsa_keygen_bits:4096
