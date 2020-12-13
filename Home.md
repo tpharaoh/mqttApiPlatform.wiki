@@ -1,0 +1,3 @@
+# Welcome to the mqttApiPlatform wiki!
+
+This project is intended as a proof of concept, so far on a private branch of this I have been quite successful at managing telemetry via MQTT and heavily using listeners for offloading the heavy lifting of the application. There is a hosted implementation with a Load Balancer, 2 server cluster (Symfony, and emqx MQTT server) and DB server. Latest stats show 6000 requests handled in about a second
